@@ -26,6 +26,15 @@ Spec-driven BCE 👉 [sbce.space](https://sbce.space): one capability spec ≡ o
 - `new` writes the spec (boundary ops + [EARS](https://alistairmavin.com/ears/) requirements) — no business code yet.
 - `apply` is idempotent: each boundary op becomes a boundary method, each requirement id (`R1.1`, …) a traceable test; code drift without a spec counterpart is surfaced, never absorbed.
 
-## Ducks
+## Ducks images
 
 https://openclipart.org/search/?query=duck#google_vignette
+
+
+## Using the api
+
+- http://ducks.bornholdt-nielsen.dk:8080/ducks
+
+- http://ducks.bornholdt-nielsen.dk:8080/ducks/1
+
+- http://ducks.bornholdt-nielsen.dk:8080/ducks/1/image
