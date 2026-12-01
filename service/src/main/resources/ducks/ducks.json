@@ -1,0 +1,6 @@
+[
+  { "id": 1, "name": "Mallory", "color": "green", "age": 4, "image": "id_1.png" },
+  { "id": 2, "name": "Daisy", "color": "yellow", "age": 1, "image": "id_2.png" },
+  { "id": 3, "name": "Sunny", "color": "yellow", "age": 2, "image": "id_3.png" },
+  { "id": 4, "name": "Snowy", "color": "white", "age": 3, "image": "id_4.png" }
+]

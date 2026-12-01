@@ -1,6 +1,6 @@
 # service-st
 
-To perform black box tests locally (uses http://localhost:8080 by default):
+To perform black box tests locally (uses http://localhost:8017 by default):
 
 ```
 mvn clean test-compile failsafe:integration-test
